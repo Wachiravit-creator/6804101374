@@ -17,7 +17,7 @@
         v-model="age"
         filled
         type="number"
-        label="Your age *"
+        label="Your age*"
       />
 
       <q-toggle
