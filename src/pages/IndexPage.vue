@@ -9,7 +9,7 @@
       <q-input
         v-model="name"
         filled
-        label="Your name *"
+        label="Your name (ชื่อ-สกุล) *"
         hint="Name and surname"
       />
 
@@ -17,23 +17,23 @@
         v-model="age"
         filled
         type="number"
-        label="Your age *"
+        label="Your age (อายุ) *"
       />
 
       <q-toggle
         v-model="accept"
-        label="I accept the license and terms"
+        label="I accept the license and terms (我接受许可和条款语言)"
       />
 
       <div>
         <q-btn
-          label="SUBMIT(提出する)"
+          label="SUBMIT (提出する)"
           type="submit"
           color="primary"
         />
 
         <q-btn
-          label="RESET(リセット)"
+          label="RESET (リセット)"
           type="reset"
           color="primary"
           flat
